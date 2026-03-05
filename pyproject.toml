@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-api"
+version = "2.0.0"
+description = "Python API for Muse device communication and data decoding."
+readme = "README.md"
+requires-python = ">=3.9.13"
+license = { file = "LICENSE" }
+authors = [
+  { name = "221e srl", email = "info@221e.com" }
+]
+dependencies = [
+  "bleak==0.22.2",
+  "frozendict==2.3.4",
+]
+
+[tool.setuptools]
+py-modules = ["Muse_Data", "Muse_HW", "Muse_Utils"]
