@@ -19,3 +19,6 @@ dependencies = [
 
 [tool.setuptools]
 py-modules = ["Muse_Data", "Muse_HW", "Muse_Utils"]
+
+[project.urls]
+Repository = "https://github.com/reforge-robotics/muse_api"
