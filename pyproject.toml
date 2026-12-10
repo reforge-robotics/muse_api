@@ -13,7 +13,7 @@ authors = [
   { name = "221e srl", email = "info@221e.com" }
 ]
 dependencies = [
-  "bleak",
+  "bleak>=0.22.2,<2",
   "frozendict==2.3.4",
 ]
 
