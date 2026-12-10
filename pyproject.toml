@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "muse-api"
-version = "2.0.0"
+version = "2.0.1"
 description = "Python API for Muse device communication and data decoding."
 readme = "README.md"
 requires-python = ">=3.9.13"
@@ -13,7 +13,7 @@ authors = [
   { name = "221e srl", email = "info@221e.com" }
 ]
 dependencies = [
-  "bleak==0.22.2",
+  "bleak",
   "frozendict==2.3.4",
 ]
 
