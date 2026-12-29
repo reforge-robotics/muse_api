@@ -1,2 +1,2 @@
-bleak==0.22.2
+bleak
 frozendict==2.3.4
